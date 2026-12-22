@@ -19,9 +19,9 @@ No mercado atual, pipelines de dados quebram silenciosamente por falta de testes
 
 **1. Clone o repositório:**
 ```bash
-git clone [https://github.com/SamuelzinPires/data-project-foundations.git](https://github.com/SamuelzinPires/data-project-foundations.git)
+git clone https://github.com/SamuelzinPires/data-project-foundations.git
 cd data-project-foundations
-````
+```
 
 **2. Instale as dependências isoladas:**
 
@@ -46,10 +46,7 @@ poetry run pytest --cov=src
 ```text
 data-project-foundations/
 ├── src/                     # Código fonte do pipeline ETL
-│   ├── extract.py           # Extração de dados brutos
-│   ├── transform.py         # Regras de negócio e limpeza
-│   ├── load.py              # Consolidação de saída
-│   └── pipeline.py          # Orquestrador principal
+│   └── pipeline.py          # Pipeline ETL: lê o CSV, limpa as colunas e salva o resultado
 ├── tests/                   # Bateria de testes unitários
 │   ├── conftest.py          # Fixtures e mocks compartilhados
 │   └── test_pipeline.py     # Casos de uso de extração e falha de I/O
