@@ -3,7 +3,7 @@ name = "data-project-foundations"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Samuel Pires ",email = "Samuelpires727@gmail.com"}
+    {name = "Samuel Pires ",email = "samueldevcontato@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.12"
